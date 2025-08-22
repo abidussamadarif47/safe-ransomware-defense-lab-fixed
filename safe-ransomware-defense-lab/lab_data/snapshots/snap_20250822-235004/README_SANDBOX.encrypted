@@ -1,0 +1,1 @@
+Sandbox for safe synthetic events. Real files should not be stored here.\n

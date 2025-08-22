@@ -1,0 +1,255 @@
+{
+  "generated_at": "2025-08-22 23:50:05",
+  "timeline": [
+    {
+      "ts": 1755885004.3367226,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\report_0.txt"
+    },
+    {
+      "ts": 1755885004.3424454,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\report_1.txt"
+    },
+    {
+      "ts": 1755885004.3493047,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\report_2.txt"
+    },
+    {
+      "ts": 1755885004.3570676,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\draft_3.txt"
+    },
+    {
+      "ts": 1755885004.3642137,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\todo_4.txt"
+    },
+    {
+      "ts": 1755885004.3703094,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\notes_5.txt"
+    },
+    {
+      "ts": 1755885004.3759742,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\report_6.txt"
+    },
+    {
+      "ts": 1755885004.3825731,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\notes_7.txt"
+    },
+    {
+      "ts": 1755885004.388916,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\draft_8.txt"
+    },
+    {
+      "ts": 1755885004.3950026,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\draft_9.txt"
+    },
+    {
+      "ts": 1755885004.4008586,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\budget_10.txt"
+    },
+    {
+      "ts": 1755885004.4072735,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\budget_11.txt"
+    },
+    {
+      "ts": 1755885004.4134722,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\draft_12.txt"
+    },
+    {
+      "ts": 1755885004.4196248,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\outline_13.txt"
+    },
+    {
+      "ts": 1755885004.4263499,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\budget_14.txt"
+    },
+    {
+      "ts": 1755885004.4333854,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\todo_15.txt"
+    },
+    {
+      "ts": 1755885004.4395952,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\report_16.txt"
+    },
+    {
+      "ts": 1755885004.446186,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\summary_17.txt"
+    },
+    {
+      "ts": 1755885004.4532876,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\outline_18.txt"
+    },
+    {
+      "ts": 1755885004.4596539,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\outline_19.txt"
+    },
+    {
+      "ts": 1755885004.4670677,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\notes_20.txt"
+    },
+    {
+      "ts": 1755885004.4731855,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\report_21.txt"
+    },
+    {
+      "ts": 1755885004.479468,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\budget_22.txt"
+    },
+    {
+      "ts": 1755885004.4858582,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\draft_23.txt"
+    },
+    {
+      "ts": 1755885004.49232,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\summary_24.txt"
+    },
+    {
+      "ts": 1755885004.5536435,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\report_25.txt"
+    },
+    {
+      "ts": 1755885004.5898712,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\notes_26.txt"
+    },
+    {
+      "ts": 1755885004.6169727,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\outline_27.txt"
+    },
+    {
+      "ts": 1755885004.6424167,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\draft_28.txt"
+    },
+    {
+      "ts": 1755885004.6658132,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\notes_29.txt"
+    },
+    {
+      "ts": 1755885004.6902556,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\notes_30.txt"
+    },
+    {
+      "ts": 1755885004.7143633,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\meeting_31.txt"
+    },
+    {
+      "ts": 1755885004.7408354,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\summary_32.txt"
+    },
+    {
+      "ts": 1755885004.7679698,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\notes_33.txt"
+    },
+    {
+      "ts": 1755885004.7944913,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\budget_34.txt"
+    },
+    {
+      "ts": 1755885004.8200781,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\outline_35.txt"
+    },
+    {
+      "ts": 1755885004.845392,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\todo_36.txt"
+    },
+    {
+      "ts": 1755885004.867148,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\meeting_37.txt"
+    },
+    {
+      "ts": 1755885004.8910182,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\report_38.txt"
+    },
+    {
+      "ts": 1755885004.9172616,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\notes_39.txt"
+    },
+    {
+      "ts": 1755885004.9412425,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\summary_40.txt"
+    },
+    {
+      "ts": 1755885004.9725924,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\meeting_41.txt"
+    },
+    {
+      "ts": 1755885005.001716,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\outline_42.txt"
+    },
+    {
+      "ts": 1755885005.0267897,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\report_43.txt"
+    },
+    {
+      "ts": 1755885005.0502486,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\draft_44.txt"
+    },
+    {
+      "ts": 1755885005.0741434,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\draft_45.txt"
+    },
+    {
+      "ts": 1755885005.1013372,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\todo_46.txt"
+    },
+    {
+      "ts": 1755885005.1298058,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\todo_47.txt"
+    },
+    {
+      "ts": 1755885005.1570961,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\draft_48.txt"
+    },
+    {
+      "ts": 1755885005.1857042,
+      "etype": "write",
+      "path": "E:\\USB Lock\\Project\\safe-ransomware-defense-lab-fixed\\safe-ransomware-defense-lab\\lab_data\\sandbox\\meeting_49.txt"
+    }
+  ]
+}
